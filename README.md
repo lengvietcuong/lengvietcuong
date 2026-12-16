@@ -11,6 +11,12 @@ I'm an **AI engineer** and **full-stack developer** with 2 years of experience b
   <a href="https://linkedin.com/in/lengvietcuong"><img src="assets/contact-icons/linkedin.svg" height="16" align="absmiddle" />&nbsp;LinkedIn</a>&nbsp;&nbsp;–&nbsp;&nbsp;<a href="https://vcuong.com/recommendation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/award-dark.svg"><img src="assets/section-icons/award.svg" height="16" align="absmiddle" /></picture>&nbsp;Recommendation from Hieu PC</a>
 </p>
 
+<p>
+  <a href="mailto:hello@vcuong.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-icons/mail-dark.svg"><img src="assets/contact-icons/mail.svg" height="15" align="absmiddle" /></picture>&nbsp;hello@vcuong.com</a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="tel:+84899150016"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-icons/phone-dark.svg"><img src="assets/contact-icons/phone.svg" height="15" align="absmiddle" /></picture>&nbsp;+84 899 150 016</a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-icons/map-pin-dark.svg"><img src="assets/contact-icons/map-pin.svg" height="15" align="absmiddle" /></picture>&nbsp;Ho Chi Minh City, Vietnam
+</p>
+
 </div>
 
 ---
