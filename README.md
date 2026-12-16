@@ -4,16 +4,12 @@
 
 I'm an **AI engineer** and **full-stack developer** with 2 years of experience building production AI systems and web applications, specializing in agentic RAG and large-scale data processing. I've built award-winning scam detection tools, enterprise threat intelligence systems, EdTech platforms, and public awareness websites serving tens of thousands of users.
 
+[![View my portfolio](https://img.shields.io/badge/View%20my%20portfolio-1E9DF1?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D)](https://vcuong.com)
+[![View my CV](https://img.shields.io/badge/View%20my%20CV-24292F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTUgMkg2YTIgMiAwIDAgMC0yIDJ2MTZhMiAyIDAgMCAwIDIgMmgxMmEyIDIgMCAwIDAgMi0yVjdaIi8%2BPHBhdGggZD0iTTE0IDJ2NGEyIDIgMCAwIDAgMiAyaDQiLz48cGF0aCBkPSJNMTAgOUg4Ii8%2BPHBhdGggZD0iTTE2IDEzSDgiLz48cGF0aCBkPSJNMTYgMTdIOCIvPjwvc3ZnPg%3D%3D)](https://vcuong.com/?view=cv)
+
 <p>
-  <a href="https://vcuong.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-icons/globe-dark.svg"><img src="assets/contact-icons/globe.svg" height="16" align="absmiddle" /></picture>&nbsp;vcuong.com</a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/lengvietcuong"><img src="assets/contact-icons/linkedin.svg" height="16" align="absmiddle" />&nbsp;LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:hello@vcuong.com"><img src="assets/contact-icons/gmail.svg" height="16" align="absmiddle" />&nbsp;hello@vcuong.com</a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/VietCuong"><img src="assets/contact-icons/leetcode.svg" height="16" align="absmiddle" />&nbsp;LeetCode</a>
+  <a href="https://linkedin.com/in/lengvietcuong"><img src="assets/contact-icons/linkedin.svg" height="16" align="absmiddle" />&nbsp;LinkedIn</a>&nbsp;&nbsp;–&nbsp;&nbsp;<a href="https://vcuong.com/recommendation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/award-dark.svg"><img src="assets/section-icons/award.svg" height="16" align="absmiddle" /></picture>&nbsp;Recommendation from Hieu PC</a>
 </p>
-
-[![View my CV](https://img.shields.io/badge/View%20my%20CV-047857?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTUgMkg2YTIgMiAwIDAgMC0yIDJ2MTZhMiAyIDAgMCAwIDIgMmgxMmEyIDIgMCAwIDAgMi0yVjdaIi8%2BPHBhdGggZD0iTTE0IDJ2NGEyIDIgMCAwIDAgMiAyaDQiLz48cGF0aCBkPSJNMTAgOUg4Ii8%2BPHBhdGggZD0iTTE2IDEzSDgiLz48cGF0aCBkPSJNMTYgMTdIOCIvPjwvc3ZnPg%3D%3D)](https://vcuong.com/?view=cv)
-
-[Letter of Recommendation from Hieu PC](https://vcuong.com/recommendation)
 
 </div>
 
