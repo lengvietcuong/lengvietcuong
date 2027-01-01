@@ -2,7 +2,7 @@
 
 # Hi, I'm Cuong
 
-I'm an **AI engineer** and **full-stack developer** with 2 years of experience building production AI systems and web applications, specializing in agentic RAG and large-scale data processing. I've built award-winning scam detection tools, enterprise threat intelligence systems, EdTech platforms, and public awareness websites serving tens of thousands of users.
+**AI engineer**, **full-stack developer**, and **valedictorian**. Built award-winning scam detectors, enterprise threat intelligence systems, and EdTech platforms serving tens of thousands of users.
 
 [![View my portfolio](https://img.shields.io/badge/View%20my%20portfolio-1E9DF1?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D)](https://vcuong.com)
 [![View my CV](https://img.shields.io/badge/View%20my%20CV-24292F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTUgMkg2YTIgMiAwIDAgMC0yIDJ2MTZhMiAyIDAgMCAwIDIgMmgxMmEyIDIgMCAwIDAgMi0yVjdaIi8%2BPHBhdGggZD0iTTE0IDJ2NGEyIDIgMCAwIDAgMiAyaDQiLz48cGF0aCBkPSJNMTAgOUg4Ii8%2BPHBhdGggZD0iTTE2IDEzSDgiLz48cGF0aCBkPSJNMTYgMTdIOCIvPjwvc3ZnPg%3D%3D)](https://vcuong.com/?view=cv)
@@ -26,12 +26,13 @@ I'm an **AI engineer** and **full-stack developer** with 2 years of experience b
 ### <img src="assets/chongluadao.svg" height="28" align="absmiddle" /> ChongLuaDao – Tech Lead & AI-Driven Threat Hunter
 `Jan 2025 – Present`
 
-- Led a team of 4 to build an AI-powered scam website detector with **300+ daily active users**, winning 2 national awards ([Nhan Tai Dat Viet](https://chongluadao.vn/posts/hanh-trinh-cua-chong-lua-dao-tai-giai-thuong-nhan-tai-dat-viet) and [Make in Vietnam](https://www.facebook.com/chongluadao.vn/posts/-ch%E1%BB%91ng-l%E1%BB%ABa-%C4%91%E1%BA%A3o-%C4%91%C6%B0%E1%BB%A3c-vinh-danh-t%E1%BA%A1i-di%E1%BB%85n-%C4%91%C3%A0n-make-in-vietnam-2025nh%E1%BB%AFng-ng%C3%A0y-cu%E1%BB%91i-n/1466142792185502/)).
-- Fine-tuned custom AI models on ~700K data points to screen millions of suspicious URLs. The models reached 99.06% accuracy on a held-out test set and detected **200K+ malicious sites** in 2 months.
-- Architected an agentic RAG system for a scam adviser AI combining semantic search, keyword search, tool calling, and real-time web search, reaching **over 3,000 users**.
-- Built a [‘real or fake’ game](https://tracnghiem.chongluadao.vn) with 500+ hand-picked questions to raise awareness of online scams for **25,000+ players**.
+- Led a team of 4 to build an AI-powered scam website detector with **10,000+ monthly active users**, winning 2 national awards ([Nhan Tai Dat Viet](https://chongluadao.vn/posts/hanh-trinh-cua-chong-lua-dao-tai-giai-thuong-nhan-tai-dat-viet) and [Make in Vietnam](https://www.facebook.com/chongluadao.vn/posts/-ch%E1%BB%91ng-l%E1%BB%ABa-%C4%91%E1%BA%A3o-%C4%91%C6%B0%E1%BB%A3c-vinh-danh-t%E1%BA%A1i-di%E1%BB%85n-%C4%91%C3%A0n-make-in-vietnam-2025nh%E1%BB%AFng-ng%C3%A0y-cu%E1%BB%91i-n/1466142792185502/)).
+- Fine-tuned custom AI models on ~700K datapoints to screen millions of suspicious URLs, reaching 99.06% accuracy and detecting **200K+ malicious sites** in 2 months.
+- Architected an agentic RAG scam adviser combining hybrid retrieval, tool calling, and real-time web search for **3,000+ users**.
+- Built a system identifying **950+ scam compounds** across 34 countries.
+- Built a [‘real or fake’ scam awareness game](https://tracnghiem.chongluadao.vn) with 500+ hand-picked questions for **25,000+ players**.
 - Boosted Lighthouse performance from 60 to 100 and scaled legacy APIs to **millions of daily requests**, secured with reCAPTCHA, Cloudflare, rate limiting, and automated alerts.
-- Served as the sole technical point of contact for **10+ international partners**.
+- Served as technical point of contact for 10+ international partners.
 
 `Next.js` `SolidJS` `TypeScript` `Python` `Go` `PostgreSQL` `Redis` `MinIO` `Docker`
 
@@ -40,11 +41,13 @@ Products: [chongluadao.vn](https://chongluadao.vn), [bit.ly/cldzalo](https://bit
 ### <img src="assets/cypeace.png" height="28" align="absmiddle" /> CyPeace – Full-stack Developer & AI Engineer
 `Mar 2026 – Present`
 
-- Built an enterprise threat intelligence platform for major Vietnamese banks and government agencies, processing **terabytes of security signals** across **20+ microservices**.
-- Architected end-to-end data pipelines with crawling and AI analysis to detect impersonation websites, social media mentions, dark web incidents, stolen credentials, leaked internal documents, and source code exposure.
-- Developed an AI agent for analysts to investigate across the entire platform's databases, with OSINT tools, playbooks, on-demand data exports, and executive DOCX/PDF report generation.
-- Implemented strict tenant isolation, role-based access control, and audit logging.
-- Credited as one of the authors of CyPeace TIP, officially registered with **[Vietnam's Copyright Office](https://vcuong.com/images/cypeace-copyright.webp)**.
+- Built a threat intelligence platform for Vietnamese enterprises, processing terabytes of security signals across **20+ microservices**.
+- Architected pipelines that crawl the dark web, breach databases, and 1,600+ threat feeds, tracking **860,000+ incidents**.
+- Engineered a brand protection engine that surfaced **38,000+ suspicious domains** through certificate monitoring, typosquatting detection, logo matching, and AI analysis.
+- Built an AI social listening system analyzing **22,000+ posts** across 9 platforms to expose scams, account trading, and brand backlash.
+- Architected an AI agent that investigates threats with **25+ tools**, playbooks, OSINT lookups, and DOCX/PDF reports.
+- Secured sensitive data with tenant isolation, granular access control, and audit logs.
+- Credited as one of the authors of CyPeace TIP, officially registered with [Vietnam's Copyright Office](https://vcuong.com/images/cypeace-copyright.webp).
 
 `SolidJS` `TypeScript` `Python` `Go` `PostgreSQL` `ClickHouse` `TimescaleDB` `Redis` `Docker` `GitHub Actions` `Resend`
 
@@ -53,10 +56,10 @@ Product: [tip.cypeace.net](https://tip.cypeace.net)
 ### <img src="assets/lumist.svg" height="28" align="absmiddle" /> Lumist (SAT Learning Platform) – Full-stack Developer & AI Engineer
 `May – Aug 2025`
 
-- Built an AI-powered, science-backed vocabulary learning system for **1,000+ users**.
-- Integrated LLMs for personalized test performance analysis & question answering.
-- Implemented a complete admin dashboard for data analytics, user & content management.
-- Resolved a critical performance issue to achieve **5x faster page loads**.
+- Built a science-backed AI vocabulary system for **1,000+ learners**.
+- Developed LLM-powered test analysis and tutoring, personalized to each student's performance.
+- Built an all-in-one admin dashboard unifying analytics, user management, and content operations.
+- Resolved a critical performance issue for **5x faster page loads**.
 
 `Next.js` `TypeScript` `Supabase` `Vercel AI SDK`
 
@@ -71,14 +74,20 @@ Product: [lumist.ai](https://lumist.ai)
 - Appeared **[4 times on Vietnam Television (VTV)](https://vcuong.com/#recognition)** to discuss AI and online scams.
 - Featured in **6 national news articles** from [Thanh Nien](https://thanhnien.vn/4-thanh-nien-tao-cong-cu-chong-lua-dao-truc-tuyen-bang-ai-185250421154003719.htm), [Nguoi Lao Dong](https://nld.com.vn/website-nhan-dien-lua-dao-cua-nhom-sinh-vien-duoc-hieu-pc-do-dau-co-gi-dac-biet-19625102908344938.htm), [Voice of Vietnam](https://vov2.vov.vn/giao-duc-dao-tao/nhom-sinh-vien-phat-trien-ai-nhan-dien-lua-dao-56531.vov2), and others.
 - Earned a **[LeetCode](https://leetcode.com/u/VietCuong/) T-shirt** for solving 750+ problems, ranking in the top 5%.
-- **Spoke at national and international events**, including:
-  - [CyberZ UniTour](https://www.facebook.com/share/p/1KbFi9vydQ/), led by Vietnam's Department of Cybersecurity (Hanoi & Ho Chi Minh City, Nov–Dec 2026)
-  - Scam Ready ASEAN Master Trainer Training (Ho Chi Minh City, Nov 2026)
-  - [Think Before You Click](https://thinkb4uclick.vcuong.com/), with IOM Vietnam and the Canadian Embassy (Hanoi, Nov 2026)
-  - [FPT International Conference on Emerging Trends in Computing](https://science.fpt.edu.vn/FETC25/Agenda#:~:text=Le%20Nguyen%20Viet%20Cuong) (Can Tho, Oct 2025)
-  - [Security Bootcamp by the Vietnam Internet Association](https://www.facebook.com/chongluadao.vn/posts/1364437172356065/) (Hue, Sep 2025)
-  - YSEALI Roundtable on Digital Economy (Online, Sep 2025)
-  - [Mekong-US Partnership Policy Dialogue on Digital Economy](https://www.stimson.org/2025/mekong-u-s-partnership-track-1-5-policy-dialogue-on-digital-economy/) (Bangkok, Aug 2025)
+
+---
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/mic-dark.svg"><img src="assets/section-icons/mic.svg" height="26" align="absmiddle" /></picture> Speaking
+
+Spoke at **prestigious national and international events**, including:
+
+- [CyberZ UniTour](https://www.facebook.com/share/p/1KbFi9vydQ/), led by Vietnam's Department of Cybersecurity (Hanoi & Ho Chi Minh City, Nov–Dec 2026)
+- [RMIT Hack-A-Venture](https://www.facebook.com/share/p/1KeuWeifzL/), as workshop speaker and industry judge (Online, Nov–Dec 2026)
+- [Scam Ready ASEAN Master Trainer Training](https://www.facebook.com/share/p/1A5MyeYGg2/) (Ho Chi Minh City, Nov 2026)
+- [Think Before You Click](https://thinkb4uclick.vcuong.com/), with IOM Vietnam and the Canadian Embassy (Hanoi, Nov 2026)
+- [FPT International Conference on Emerging Trends in Computing](https://science.fpt.edu.vn/FETC25/Agenda#:~:text=Le%20Nguyen%20Viet%20Cuong) (Can Tho, Oct 2025)
+- [Security Bootcamp by the Vietnam Internet Association](https://www.facebook.com/chongluadao.vn/posts/1364437172356065/) (Hue, Sep 2025)
+- YSEALI & [Mekong-US Partnership](https://www.stimson.org/2025/mekong-u-s-partnership-track-1-5-policy-dialogue-on-digital-economy/) dialogues on Digital Economy (Online & Bangkok, Aug–Sep 2025)
 
 ---
 
@@ -97,7 +106,7 @@ Product: [lumist.ai](https://lumist.ai)
 ### <img src="assets/examinai.svg" height="28" align="absmiddle" /> Examinai
 **AI-powered IELTS Learning Platform**
 
-- Built a platform for IELTS Speaking and Writing practice with **1,000+ practice tests** and AI examiners, combining LLMs with text-to-speech and speech-to-text models, reaching **100+ users organically**.
+- Built a platform for IELTS Speaking and Writing practice with **1,000+ practice tests** and AI examiners, combining LLMs with text-to-speech and speech-to-text models, reaching 100+ users organically.
 - Architected writing and speaking assessment flows combining multiple LLM judges, with official marking criteria, structured outputs, and response streaming.
 - Built an agentic RAG system with an IELTS knowledge base for accurate question answering.
 
@@ -112,7 +121,7 @@ Product: [lumist.ai](https://lumist.ai)
 ### [Content-Aware Malicious Website Detection Using Multilingual BERT](https://doi.org/10.1007/s10791-026-10641-9)
 *Published in Discover Computing (Springer Nature, Scopus Q2)*
 
-- **Trained 20+ models** across transformers, traditional ML, and hybrid ensembles, reaching **99.06% accuracy** on a 68,954-sample test set, **surpassing 4 prior works** by up to 7.70 points.
+- Trained 20+ models across transformers, traditional ML, and hybrid ensembles, reaching **99.06% accuracy** on a 68,954-sample test set, surpassing 4 prior works by up to 7.70 points.
 - Compiled and cleaned a large-scale dataset of **689,556 webpages** from four real-world sources.
 - Designed an HTML-to-Markdown preprocessing pipeline to **reduce input length by over 96%**.
 - Conducted parallel training on a network of cloud-based GPUs, optimizing cost and performance.
@@ -120,7 +129,7 @@ Product: [lumist.ai](https://lumist.ai)
 ### [A Novel Spam Review Detection Architecture Using Large Language Models](https://bit.ly/cuongfetc)
 *Published at the FPT International Conference on Emerging Trends in Computing*
 
-- **Fine-tuned 3 LLMs using LoRA** to detect spam reviews on Vietnamese e-commerce platforms.
+- Fine-tuned 3 LLMs using LoRA to detect spam reviews on Vietnamese e-commerce platforms.
 - **Surpassed prior work** in accuracy (92.12% vs. 88.54%) and F1 score (78.86% vs. 73.49%).
 - Analyzed and compared model architectures and sizes in detail (PhoBERT vs Llama 1B, 8B, 70B).
 - Deployed models using serverless GPU inference for scalability and cost-effectiveness.
