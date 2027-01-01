@@ -129,7 +129,7 @@ Product: [lumist.ai](https://lumist.ai)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/graduation-cap-dark.svg"><img src="assets/section-icons/graduation-cap.svg" height="26" align="absmiddle" /></picture> Education
 
-<img src="assets/swinburne.svg" height="36" align="absmiddle" /> **Valedictorian** at Swinburne University of Technology – Bachelor of Artificial Intelligence
+<img src="assets/swinburne.svg" height="36" align="absmiddle" /> **Valedictorian** at Swinburne University of Technology – Bachelor of Computer Science (AI Major)
 
 - **[3.917/4 GPA](https://vcuong.com/pdfs/academic-transcript.pdf)**. Achieved the Best Performance award (highest grade) in [14/25 courses](https://www.linkedin.com/in/lengvietcuong/details/education/).
 - Achieved **[1000/1000](https://vcuong.com/images/aws-score.webp)** on the [AWS Certified AI Practitioner](https://www.credly.com/badges/2453441b-a0cb-4f93-8288-cd338f624c5b) exam.
