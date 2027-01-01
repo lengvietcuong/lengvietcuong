@@ -67,6 +67,7 @@ Product: [lumist.ai](https://lumist.ai)
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/award-dark.svg"><img src="assets/section-icons/award.svg" height="26" align="absmiddle" /></picture> Awards & Recognition
 
 - Achieved **3rd place in the [Best Developers in Vietnam 2023](https://www.facebook.com/watch/?v=845546950592773)** hackathon against 400+ participants.
+- Received **2 official letters** of [commendation](https://vcuong.com/?view=gia-lai-commendation) and [appreciation](https://vcuong.com/?view=hai-phong-appreciation) from the Gia Lai and Hai Phong police.
 - Appeared **[4 times on Vietnam Television (VTV)](https://vcuong.com/#recognition)** to discuss AI and online scams.
 - Featured in **6 national news articles** from [Thanh Nien](https://thanhnien.vn/4-thanh-nien-tao-cong-cu-chong-lua-dao-truc-tuyen-bang-ai-185250421154003719.htm), [Nguoi Lao Dong](https://nld.com.vn/website-nhan-dien-lua-dao-cua-nhom-sinh-vien-duoc-hieu-pc-do-dau-co-gi-dac-biet-19625102908344938.htm), [Voice of Vietnam](https://vov2.vov.vn/giao-duc-dao-tao/nhom-sinh-vien-phat-trien-ai-nhan-dien-lua-dao-56531.vov2), and others.
 - Earned a **[LeetCode](https://leetcode.com/u/VietCuong/) T-shirt** for solving 750+ problems, ranking in the top 5%.
@@ -86,16 +87,12 @@ Product: [lumist.ai](https://lumist.ai)
 - **[Crypto-Asset Investigation Training](https://dieutrataisanmahoa.vn)** `Nov 2026`<br>Built a site for training on tracing and recovering crypto assets, attended by **over 27,000 police officers** across Vietnam.
 - **[Scam Ready ASEAN Vietnam](https://scamreadyasean.chongluadao.vn)** `Nov 2026`<br>Built the bilingual Vietnamese portal for the ASEAN Foundation and Google.org scam-awareness programme in 11 ASEAN countries.
 - **[CyberZ](https://cyberz.tapchianninhmang.vn)** `Oct 2026`<br>Developed a platform for Vietnam's Department of Cybersecurity (A05) to run a national anti-scam contest, with submissions, scam checking and reporting, and an awareness game played by **over 2,500 students**.
-- **[Gia Lai Digital Trust Alliance](https://www.niemtinsogialai.vn)** `Jul 2026`<br>Built an online safety portal run with the Gia Lai provincial police's Digital Trust Alliance Club, with scam detection tools and online scam quizzes played by **over 87,000 people**. Received a [letter of commendation](https://vcuong.com/?view=gia-lai-commendation) from the Gia Lai Provincial Police.
+- **[Gia Lai Digital Trust Alliance](https://www.niemtinsogialai.vn)** `Jul 2026`<br>Built an online safety portal run with the Gia Lai provincial police's Digital Trust Alliance Club, with scam detection tools and online scam quizzes played by **over 87,000 people**.
 - **[Hai Phong Digital Skills](https://www.kynangsohaiphong.vn)** `Jul 2026`<br>Built the platform for the Hai Phong AI Challenge 2026, with **over 2,200 middle school students** from over 80 schools taking part.
 
 ---
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/rocket-dark.svg"><img src="assets/section-icons/rocket.svg" height="26" align="absmiddle" /></picture> Personal Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/rocket-dark.svg"><img src="assets/section-icons/rocket.svg" height="26" align="absmiddle" /></picture> Personal Project
 
 ### <img src="assets/examinai.svg" height="28" align="absmiddle" /> Examinai
 **AI-powered IELTS Learning Platform**
@@ -108,23 +105,6 @@ Product: [lumist.ai](https://lumist.ai)
 
 [Try Examinai](https://examinai.vcuong.com)
 
-</td>
-<td width="50%" valign="top">
-
-### <img src="assets/infinitecompute.svg" height="28" align="absmiddle" /> InfiniteCompute
-**E-commerce Store for GPUs with AI Advisor**
-
-- Built a complete e-commerce store with order tracking, reviews, coupons, and an admin dashboard.
-- Created an AI advisor via agentic RAG with product database access and real-time web search.
-
-`Vue.js` `Python (FastAPI)` `PostgreSQL (pgvector)` `Docker` `OpenRouter`
-
-[Try InfiniteCompute](https://infinitecompute.vcuong.com)
-
-</td>
-</tr>
-</table>
-
 ---
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-icons/flask-conical-dark.svg"><img src="assets/section-icons/flask-conical.svg" height="26" align="absmiddle" /></picture> Research
@@ -132,7 +112,7 @@ Product: [lumist.ai](https://lumist.ai)
 ### [Content-Aware Malicious Website Detection Using Multilingual BERT](https://doi.org/10.1007/s10791-026-10641-9)
 *Published in Discover Computing (Springer Nature, Scopus Q2)*
 
-- **Trained 20+ models** across transformers, traditional ML, and hybrid ensembles, reaching **99.06% accuracy** on a 68,954-sample test set, **surpassing 4 prior works** by up to 8.28% in accuracy.
+- **Trained 20+ models** across transformers, traditional ML, and hybrid ensembles, reaching **99.06% accuracy** on a 68,954-sample test set, **surpassing 4 prior works** by up to 7.70 points.
 - Compiled and cleaned a large-scale dataset of **689,556 webpages** from four real-world sources.
 - Designed an HTML-to-Markdown preprocessing pipeline to **reduce input length by over 96%**.
 - Conducted parallel training on a network of cloud-based GPUs, optimizing cost and performance.
